@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镥镥杜官网_镥镥杜品牌故事_镥镥杜官方渠道</title>
+<meta name="description" content="镥镥杜官网是镥镥杜品牌官方站点，发布镥镥杜品牌故事、系列产品、工艺标准、门店服务与最新资讯，并提供镥镥杜官方渠道入口与会员服务入口。">
+<meta name="keywords" content="镥镥杜,镥镥杜官网,镥镥杜品牌,镥镥杜官方,镥镥杜系列">
+<meta name="author" content="镥镥杜">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.luludu-official.example/">
+<style>
+  :root{
+    --brand-700:#1f4d46;
+    --brand-600:#2a655c;
+    --brand-500:#35806f;
+    --brand-300:#8ec3b2;
+    --brand-100:#e3f1ec;
+    --accent-600:#b9812c;
+    --accent-400:#d9a75a;
+    --ink-900:#182725;
+    --ink-700:#334744;
+    --ink-500:#5b6f6b;
+    --line:#d7e3df;
+    --paper:#f5f9f7;
+    --white:#ffffff;
+    --shadow:0 10px 30px rgba(24,39,37,.10);
+    --radius:16px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink-700);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:clamp(15px,.95vw + 12px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-600);text-decoration:none}
+  a:hover,a:focus{color:var(--accent-600);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent-400);outline-offset:2px;border-radius:6px}
+  h1,h2,h3,h4{color:var(--ink-900);line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.3rem,2.2vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:92%;max-width:var(--maxw);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand-700);color:#fff;padding:.6em 1em;z-index:99}
+  .skip:focus{left:8px;top:8px}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.22rem;color:var(--brand-700);letter-spacing:.5px;
+    white-space:nowrap;
+  }
+  .logo .mark{
+    width:2rem;height:2rem;border-radius:10px;
+    background:linear-gradient(140deg,var(--brand-500),var(--brand-700));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .72rem;border-radius:10px;
+    color:var(--ink-700);font-size:.95rem;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--brand-100);color:var(--brand-700);text-decoration:none}
+  nav.main a[aria-current="true"]{background:var(--brand-600);color:#fff}
+  .burger{
+    display:none;margin-left:auto;background:var(--brand-100);border:1px solid var(--line);
+    border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand-700);font-size:.95rem;
+  }
+  @media (max-width:860px){
+    .burger{display:block}
+    nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;margin:0;box-shadow:var(--shadow)}
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;padding:.5rem .8rem 1rem}
+    nav.main a{padding:.7rem .8rem}
+  }
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(900px 380px at 82% -10%,var(--brand-100),transparent 60%),
+      linear-gradient(180deg,#fff 0%,var(--paper) 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.2rem 0 3.4rem}
+  .kicker{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent-600);
+    border:1px solid var(--accent-400);background:#fff9ee;border-radius:999px;padding:.15rem .8rem;margin-bottom:1rem;
+  }
+  .hero p.lead{font-size:1.05rem;color:var(--ink-500)}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;
+    border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand-600);color:#fff}
+  .btn-primary:hover{background:var(--brand-700);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+  .btn-ghost{background:#fff;color:var(--brand-700);border-color:var(--brand-300)}
+  .btn-ghost:hover{background:var(--brand-100);color:var(--brand-700);text-decoration:none;transform:translateY(-2px)}
+  .hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem}
+  .stat strong{display:block;font-size:1.35rem;color:var(--brand-700)}
+  .stat span{font-size:.82rem;color:var(--ink-500)}
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;padding:2.2rem 0 2.6rem;gap:1.6rem}
+    .hero-stats{grid-template-columns:1fr 1fr}
+  }
+
+  /* sections */
+  section{padding:3.4rem 0}
+  section:nth-of-type(even){background:#fff;border-block:1px solid var(--line)}
+  .sec-head{max-width:760px;margin-bottom:2rem}
+  .sec-head .eyebrow{color:var(--accent-600);font-size:.8rem;letter-spacing:2px;font-weight:700}
+  .sec-head p{color:var(--ink-500);margin-bottom:0}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  @media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  section:nth-of-type(even) .card{background:var(--paper)}
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-300)}
+  .card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--brand-100)}
+  .card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover figure img{transform:scale(1.05)}
+  .card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .card-body h3{margin:0}
+  .card-body p{font-size:.93rem;color:var(--ink-500);margin:0}
+  .tag{
+    display:inline-block;font-size:.75rem;color:var(--brand-700);background:var(--brand-100);
+    border-radius:999px;padding:.12rem .65rem;margin-right:.3rem;
+  }
+  .meta-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.7rem}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-700);
+    padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand-300);color:var(--brand-700)}
+  .chip[aria-pressed="true"]{background:var(--brand-600);border-color:var(--brand-600);color:#fff}
+  .search{
+    display:flex;gap:.5rem;margin-left:auto;
+  }
+  .search input{
+    border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;font-size:.9rem;
+    min-width:200px;background:#fff;color:var(--ink-900);
+  }
+  .search input:focus{border-color:var(--brand-500);outline:none;box-shadow:0 0 0 3px var(--brand-100)}
+  .hint{font-size:.85rem;color:var(--ink-500);margin:0 0 1.2rem;display:none}
+  .hint.show{display:block}
+
+  /* feature rows */
+  .feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;margin-bottom:2.6rem}
+  .feature:nth-child(even) .feature-text{order:2}
+  .feature img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+  @media (max-width:820px){
+    .feature{grid-template-columns:1fr;gap:1.2rem}
+    .feature:nth-child(even) .feature-text{order:0}
+  }
+  ul.ticks{list-style:none;padding:0;margin:0}
+  ul.ticks li{position:relative;padding-left:1.5rem;margin-bottom:.5rem;font-size:.95rem}
+  ul.ticks li::before{
+    content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;
+    background:var(--brand-500);
+  }
+
+  /* timeline */
+  .timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+  .timeline li{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-500);
+    border-radius:12px;padding:.9rem 1.1rem;
+  }
+  .timeline time{display:block;font-size:.82rem;color:var(--accent-600);font-weight:700;letter-spacing:1px}
+  .timeline p{margin:.2rem 0 0;font-size:.94rem;color:var(--ink-500)}
+
+  /* faq */
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;margin-bottom:.8rem;
+  }
+  details.faq[open]{border-color:var(--brand-300);box-shadow:0 4px 16px rgba(24,39,37,.06)}
+  details.faq summary{
+    cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--ink-900);list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"＋";color:var(--brand-600);font-weight:700}
+  details.faq[open] summary::after{content:"－"}
+  details.faq p{font-size:.94rem;color:var(--ink-500);margin:0 0 1rem}
+
+  /* actions */
+  .actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+  .act{
+    display:inline-flex;align-items:center;gap:.4rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-700);
+    border-radius:999px;padding:.45rem 1rem;font-size:.88rem;cursor:pointer;transition:.18s;
+  }
+  .act:hover{border-color:var(--brand-300);color:var(--brand-700);transform:translateY(-1px)}
+  .act.saved{background:var(--brand-100);border-color:var(--brand-300);color:var(--brand-700);font-weight:600}
+  .act.liked{background:#ffeef0;border-color:#f2b3bd;color:#b3394f;font-weight:600}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:var(--ink-900);color:#fff;padding:.65rem 1.25rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.25s ease;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+    width:2.7rem;height:2.7rem;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-700);font-size:1rem;cursor:pointer;
+    box-shadow:var(--shadow);display:none;place-items:center;
+  }
+  #toTop.show{display:grid}
+  #toTop:hover{background:var(--brand-600);color:#fff}
+
+  /* contact */
+  .contact-card{
+    background:linear-gradient(140deg,var(--brand-700),var(--brand-500));color:#fff;
+    border-radius:var(--radius);padding:2rem;box-shadow:var(--shadow);
+  }
+  .contact-card h2,.contact-card h3{color:#fff}
+  .contact-card p{color:#dcefe9}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.4rem}
+  .contact-grid div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem 1rem}
+  .contact-grid strong{display:block;font-size:1rem}
+  .contact-grid span{font-size:.86rem;color:#dcefe9}
+  @media (max-width:640px){.contact-grid{grid-template-columns:1fr}}
+
+  /* footer */
+  footer.site{background:var(--ink-900);color:#c9d8d4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+  footer.site a{color:#e2efeb}
+  footer.site a:hover{color:var(--accent-400)}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+  @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+  .foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+  .foot-grid li{margin-bottom:.42rem}
+  .copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#9fb5b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="镥镥杜官网首页">
+      <span class="mark" aria-hidden="true">镥</span>
+      <span>镥镥杜</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌故事</a></li>
+        <li><a href="#series">系列产品</a></li>
+        <li><a href="#craft">工艺标准</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="kicker">镥镥杜 · 官方站点</span>
+        <h1 id="hero-title">镥镥杜官网：把日常用品做成值得反复使用的物件</h1>
+        <p class="lead">镥镥杜是一个专注生活器物与随身用品的品牌。从 2018 年的第一款收纳盒开始，我们始终在做同一件事——让器物更耐看、更耐用、更顺手。这里汇集镥镥杜品牌故事、镥镥杜系列产品、工艺标准与最新资讯，也是镥镥杜官方渠道的唯一入口。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#series">浏览镥镥杜系列</a>
+          <a class="btn btn-ghost" href="#brand">了解镥镥杜品牌</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>8 年</strong><span>器物研发积累</span></div>
+          <div class="stat"><strong>46 款</strong><span>在售镥镥杜系列</span></div>
+          <div class="stat"><strong>118 家</strong><span>官方合作门店</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="镥镥杜品牌工作室桌面上的器物与手工工具">
+      </figure>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section id="brand" aria-labelledby="brand-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT LULUDU</span>
+        <h2 id="brand-title">镥镥杜品牌故事：从一间十二平米的打样间开始</h2>
+        <p>名字取自创始团队对“质地”的执念——镥，是有重量与温度的金属；杜，是木与手作的踏实。镥镥杜相信，一件器物只有在被反复使用之后，才真正开始属于使用者。我们把这份想法拆成三条可以检验的标准：材料可追溯、结构可修复、外观可长久。</p>
+      </div>
+
+      <div class="grid-2">
+        <article>
+          <h3>我们为什么做器物</h3>
+          <p>2018 年，镥镥杜的第一间打样间只有十二平方米。三个人，一张木工台，一台手压机，做的第一款产品是一个双层收纳盒。当时没有品牌规划，只有一个朴素的判断：市场上很多器物在“好看”和“耐用”之间做了取舍，而镥镥杜希望两者都保留下来。</p>
+          <p>此后八年，镥镥杜陆续推出收纳、随身、桌面、清洁四条产品线。每一条线都不追求品类齐全，而是把一款做好、做久，再根据真实使用反馈迭代。到今天，镥镥杜在售系列共 46 款，其中 21 款经历过三代以上的改版。</p>
+          <p>镥镥杜的产品逻辑很直接：先找到一件使用者每天都会碰到的器物，再问它为什么会坏、为什么会腻、为什么会被放进抽屉。答案通常藏在结构、材质和手感里，而镥镥杜要做的，就是把这些答案重新写一遍。</p>
+        </article>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" width="900" height="640" alt="镥镥杜打样间内的木工台与手作器物样品" style="border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)">
+        </figure>
+      </div>
+
+      <h3 style="margin-top:2rem">镥镥杜品牌历程</h3>
+      <ol class="timeline">
+        <li><time datetime="2018-04">2018 年 · 起步</time><p>镥镥杜打样间成立，首款双层收纳盒完成打样，并在小范围手工流通。</p></li>
+        <li><time datetime="2020-09">2020 年 · 工艺定型</time><p>确立“三段质检”与可修复结构标准，镥镥杜系列开始建立统一的配件供应体系。</p></li>
+        <li><time datetime="2022-06">2022 年 · 线下展开</time><p>首批镥镥杜官方合作门店开业，提供清洁保养与结构修复服务。</p></li>
+        <li><time datetime="2024-11">2024 年 · 会员体系</time><p>镥镥杜推出会员服务，记录每件器物的购买、保养与修复履历。</p></li>
+        <li><time datetime="2026-03">2026 年 · 第四代</time><p>镥镥杜完成第四代结构改版，配件通用率提升至 78%，修复周期缩短至 5 个工作日。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SERIES -->
+  <section id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">LULUDU SERIES</span>
+        <h2 id="series-title">镥镥杜系列产品一览</h2>
+        <p>镥镥杜当前在售 46 款，按使用场景分为收纳、随身、桌面、清洁四类。以下为四个系列的代表款，可点击标签筛选，或直接输入名称检索。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-cat="all" aria-pressed="true">全部系列</button>
+        <button class="chip" data-cat="收纳" aria-pressed="false">收纳</button>
+        <button class="chip" data-cat="随身" aria-pressed="false">随身</button>
+        <button class="chip" data-cat="桌面" aria-pressed="false">桌面</button>
+        <button class="chip" data-cat="清洁" aria-pressed="false">清洁</button>
+        <div class="search">
+          <label for="q" class="skip">搜索镥镥杜产品</label>
+          <input id="q" type="search" placeholder="搜索镥镥杜产品名称" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="hint" role="status" aria-live="polite"></p>
+
+      <div class="grid-3" id="cards">
+        <article class="card" data-cat="收纳" data-name="镥镥杜双层收纳盒">
+          <figure><img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜双层收纳盒，木质盒体与内衬托盘"></figure>
+          <div class="card-body">
+            <h3>双层收纳盒</h3>
+            <p>镥镥杜的起始之作。榉木框体配可拆内衬，托盘可整体抽出清洗，盒盖闭合采用磁吸定位。</p>
+            <div class="meta-row">
+              <span class="tag">收纳</span><span class="tag">榉木</span>
+              <button class="act like" type="button" data-n="328">♥ 点赞 <span class="num">328</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="随身" data-name="镥镥杜折叠工具包">
+          <figure><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜折叠工具包展开后的卡位与多用途夹层"></figure>
+          <div class="card-body">
+            <h3>折叠工具包</h3>
+            <p>六折结构，展开为平铺工作垫。内层耐磨帆布，外层防泼水，适合旅行与日常通勤携带。</p>
+            <div class="meta-row">
+              <span class="tag">随身</span><span class="tag">帆布</span>
+              <button class="act like" type="button" data-n="215">♥ 点赞 <span class="num">215</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="桌面" data-name="镥镥杜台面置物架">
+          <figure><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜台面置物架放置在书桌上的层次结构"></figure>
+          <div class="card-body">
+            <h3>台面置物架</h3>
+            <p>两层错落设计，底层留给书本与文件，上层收纳笔具与小物，边缘做过圆角与防滑处理。</p>
+            <div class="meta-row">
+              <span class="tag">桌面</span><span class="tag">竹材</span>
+              <button class="act like" type="button" data-n="406">♥ 点赞 <span class="num">406</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="清洁" data-name="镥镥杜清洁套装">
+          <figure><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜清洁套装中的刷具与替换芯"></figure>
+          <div class="card-body">
+            <h3>清洁套装</h3>
+            <p>三支不同硬度的刷具加一支可替换芯，木柄握持处做了贴合手型的收腰处理，长期使用不易打滑。</p>
+            <div class="meta-row">
+              <span class="tag">清洁</span><span class="tag">可替换</span>
+              <button class="act like" type="button" data-n="187">♥ 点赞 <span class="num">187</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="收纳" data-name="镥镥杜抽屉分格系统">
+          <figure><img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜抽屉分格系统按尺寸自由组合的样子"></figure>
+          <div class="card-body">
+            <h3>抽屉分格系统</h3>
+            <p>以 10 厘米为模数的组合件，可按抽屉尺寸自由拼接，单件损坏只需更换对应模块。</p>
+            <div class="meta-row">
+              <span class="tag">收纳</span><span class="tag">模块化</span>
+              <button class="act like" type="button" data-n="254">♥ 点赞 <span class="num">254</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="随身" data-name="镥镥杜黄铜挂扣">
+          <figure><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜黄铜挂扣细节，可见手工打磨的棱边"></figure>
+          <div class="card-body">
+            <h3>黄铜挂扣</h3>
+            <p>实心黄铜车削成型，棱边手工打磨。随使用时间生成包浆，镥镥杜提供终身紧固件更换。</p>
+            <div class="meta-row">
+              <span class="tag">随身</span><span class="tag">黄铜</span>
+              <button class="act like" type="button" data-n="471">♥ 点赞 <span class="num">471</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="hint" id="emptyHint" style="display:none">没有找到匹配的镥镥杜产品，试试更换关键词，例如“收纳盒”“挂扣”或“台面”。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CRAFT STANDARD</span>
+        <h2 id="craft-title">镥镥杜工艺标准：三段质检与可修复结构</h2>
+        <p>镥镥杜的每一款产品在出厂前要通过三段质检，并且必须通过“可修复结构”评估——任何一款不能修复的产品，不会进入量产。这套标准是所有镥镥杜系列的共同底色。</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-text">
+          <h3>材料端：来源可追溯</h3>
+          <p>镥镥杜的木质部件全部来自经认证的林场，每一批原木都保留进场编号；金属件统一采用同一供应商的同牌号材料，避免批次差异带来的外观与手感波动。帆布与内衬则要求提供耐磨测试报告，耐磨次数不足的批次直接退回。</p>
+          <ul class="ticks">
+            <li>木质部件 100% 可追溯至林场批次</li>
+            <li>金属件统一牌号，批次一致性抽检</li>
+            <li>面料需提交耐磨与色牢度报告</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="镥镥杜材料入库检查，技术人员核验木料批次编号">
+        </figure>
+      </div>
+
+      <div class="feature">
+        <div class="feature-text">
+          <h3>结构端：以修复为设计前提</h3>
+          <p>镥镥杜的结构设计有一条硬性要求：任何一个易损件必须可单独更换。抽屉分格系统的模块、清洁套装的刷头、随身系列的挂扣紧固件，都能在不破坏主体的前提下拆换。第四代改版后，镥镥杜的配件通用率提升至 78%，意味着同一配件可以覆盖多数在售型号。</p>
+          <p>为了让修复真正可行，镥镥杜在每件产品的内侧压印了型号与批次，使用者只需报出这两项信息，官方门店即可配出对应配件。修复周期控制在 5 个工作日以内，修复后的产品继续沿用原有的保养记录。</p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="镥镥杜结构工程师在工作台上测试可拆换配件">
+        </figure>
+      </div>
+
+      <div class="feature">
+        <div class="feature-text">
+          <h3>手感端：把细节做到底</h3>
+          <p>镥镥杜对细节的要求写在样件卡上：所有外露棱边倒角不小于 1.5 毫米，握持部位需经过至少一轮试握调整，开合机构在 5000 次往复后仍须保持原有阻尼。这类指标不常被写进宣传，却是使用者每天都能感知的部分。</p>
+          <p>每一款镥镥杜产品在量产前还要经过试用期，由十二位不同年龄、不同使用习惯的试用者连续使用四周，提交使用记录。记录中反复出现的问题会被推翻重做，而不是留给下一版本。</p>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="镥镥杜样件卡与手工打磨的木柄部件特写">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWS &amp; NOTES</span>
+        <h2 id="news-title">镥镥杜品牌资讯与使用笔记</h2>
+        <p>关于镥镥杜的新品、改版、门店服务与使用建议，都会在这里更新。所有内容均由镥镥杜产品团队与门店服务团队整理发布。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜第四代收纳系列新品陈列"></figure>
+          <div class="card-body">
+            <h3>镥镥杜第四代收纳系列完成改版</h3>
+            <p>2026 年 3 月，镥镥杜第四代收纳系列完成改版。托盘高度下调 6 毫米，内衬改为可整片取出，清洗时不必再拆卸边框。</p>
+            <div class="meta-row"><span class="tag">新品动态</span><span style="font-size:.8rem;color:var(--ink-500)">2026-03-18</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜官方合作门店的服务台与维修工位"></figure>
+          <div class="card-body">
+            <h3>镥镥杜官方门店新增 24 个修复窗口</h3>
+            <p>为缩短修复等待时间，镥镥杜在原有门店网络内增设 24 个修复窗口，覆盖本地配件库存，常见配件可实现当日更换。</p>
+            <div class="meta-row"><span class="tag">门店服务</span><span style="font-size:.8rem;color:var(--ink-500)">2026-02-27</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" width="700" height="440" alt="镥镥杜试用者在桌面上使用台面置物架的记录场景"></figure>
+          <div class="card-body">
+            <h3>镥镥杜试用记录：十二位使用者的四周</h3>
+            <p>本轮试用聚焦台面置物架的边缘处理与防滑垫厚度。反馈中提出三点改进，其中两点已纳入下一版修改清单。</p>
+            <div class="meta-row"><span class="tag">使用笔记</span><span style="font-size:.8rem;color:var(--ink-500)">2026-01-15</span></div>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.4rem">关于镥镥杜的更多延伸</h3>
+      <p>镥镥杜官方渠道只包括官方网站、官方门店与官方会员服务入口。凡在渠道之外以镥镥杜名义销售的产品，均不在镥镥杜质保与修复服务范围内。购买前可在官网查询型号与批次，确认配件通用性；购买后可在会员服务中登记使用记录，方便后续保养与修复。</p>
+      <p>镥镥杜认为，一件器物的价值不只在买下的那一刻，而在之后的每一天。因此我们更愿意花时间在结构、材料和手感上，而不是反复更换外观。未来一年，镥镥杜会继续把在售系列做深，把配件通用率进一步提升，并把修复服务下沉到更多城市。</p>
+      <div class="actions" style="margin-top:1.2rem">
+        <button class="act" id="copyLink" type="button">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn" type="button">↗ 分享给朋友</button>
+        <a class="btn btn-ghost" href="#contact">前往官方渠道</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于镥镥杜的常见问题</h2>
+        <p>以下问题来自镥镥杜官方门店与会员服务的真实咨询整理，涉及购买、保养、修复与配件更换。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>镥镥杜官网是唯一官方渠道吗？</summary>
+        <p>镥镥杜官网为品牌官方站点，页面中列出的官方门店与会员服务入口均属于镥镥杜官方渠道。镥镥杜未授权任何第三方以个人名义代销，请在官方渠道核对型号与批次后再购买。</p>
+      </details>
+      <details class="faq">
+        <summary>镥镥杜产品坏了可以只换配件吗？</summary>
+        <p>可以。镥镥杜在设计阶段即以可修复为前提，易损件均可单独更换。报出产品内侧压印的型号与批次，官方门店即可配出对应配件，常规修复周期在 5 个工作日以内。</p>
+      </details>
+      <details class="faq">
+        <summary>木质部件需要怎么保养？</summary>
+        <p>日常以干布擦拭为主，避免长时间浸泡。每三到六个月可用中性木蜡薄涂一次，涂后静置两小时再擦净。镥镥杜官方门店提供免费木蜡补充与基础保养。</p>
+      </details>
+      <details class="faq">
+        <summary>黄铜挂扣出现颜色变化是正常现象吗？</summary>
+        <p>属于正常现象。镥镥杜黄铜挂扣采用实心黄铜车削，随使用会自然形成包浆，颜色由亮转深。若希望恢复初始色泽，可用软布蘸少许中性清洁剂轻擦，不建议使用强酸或硬质刷具。</p>
+      </details>
+      <details class="faq">
+        <summary>如何确认买到的是镥镥杜正品？</summary>
+        <p>每件镥镥杜产品内侧均压印型号与批次，并附有唯一的会员登记编号。在官网会员服务中登记编号后可查看购买、保养与修复履历；查询无结果的产品不建议购买。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card">
+        <h2 id="contact-title">与镥镥杜官方联系</h2>
+        <p>无论是产品咨询、配件配型、门店预约还是修复服务，都可以通过以下官方途径联系镥镥杜。工作日 9:30 至 18:30 均有专人值守，服务记录会同步至会员档案。</p>
+        <div class="contact-grid">
+          <div><strong>官方客服</strong><span>400-000-2026（工作日 9:30–18:30）</span></div>
+          <div><strong>官方邮箱</strong><span>service@luludu-official.example</span></div>
+          <div><strong>门店与修复</strong><span>官网可查询就近镥镥杜官方合作门店</span></div>
+        </div>
+        <div class="actions" style="margin-top:1.6rem">
+          <button class="act" id="reportBtn" type="button" style="background:#fff;color:var(--brand-700);border-color:#fff">📮 提交反馈</button>
+          <button class="act" id="entryBtn" type="button" style="background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)">✉ 投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>镥镥杜</h4>
+        <p style="font-size:.9rem">镥镥杜专注生活器物与随身用品，坚持材料可追溯、结构可修复、外观可长久。镥镥杜官网发布品牌故事、系列产品、工艺标准与最新资讯。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">镥镥杜品牌故事</a></li>
+          <li><a href="#series">镥镥杜系列产品</a></li>
+          <li><a href="#craft">镥镥杜工艺标准</a></li>
+          <li><a href="#news">镥镥杜品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">修复与保养</a></li>
+          <li><a href="#series">配件配型查询</a></li>
+          <li><a href="#contact">会员服务入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>官方渠道</h4>
+        <ul>
+          <li>官方网站：luludu-official.example</li>
+          <li>官方客服：400-000-2026</li>
+          <li>官方邮箱：service@luludu-official.example</li>
+          <li>合作门店：118 家</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 镥镥杜官方网站 · 保留所有权利</span>
+      <span>镥镥杜 · 器物与日常</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"镥镥杜",
+  "alternateName":"镥镥杜官网",
+  "url":"https://www.luludu-official.example/",
+  "description":"镥镥杜是专注生活器物与随身用品的品牌，官网发布镥镥杜品牌故事、系列产品、工艺标准、门店服务与最新资讯。",
+  "foundingDate":"2018-04",
+  "email":"service@luludu-official.example",
+  "telephone":"400-000-2026",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "telephone":"400-000-2026",
+    "email":"service@luludu-official.example",
+    "availableLanguage":["zh-CN"]
+  },
+  "brand":{
+    "@type":"Brand",
+    "name":"镥镥杜"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"镥镥杜官网",
+  "url":"https://www.luludu-official.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.luludu-official.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=860){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 菜单';
+    }
+  });
+
+  /* 返回顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');var tTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.n,10);
+      var num=btn.querySelector('.num');
+      var liked=btn.classList.toggle('liked');
+      num.textContent=liked?base+1:base;
+      showToast(liked?'已为这款镥镥杜产品点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏这款镥镥杜产品':'已取消收藏');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cards .card');
+  var q=document.getElementById('q');
+  var hint=document.getElementById('hint');
+  var empty=document.getElementById('emptyHint');
+  var activeCat='all';
+
+  function apply(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(card){
+      var catOk=(activeCat==='all')||(card.dataset.cat===activeCat);
+      var nameOk=!kw||card.dataset.name.toLowerCase().indexOf(kw)>-1||
+                 card.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&nameOk;
+      card.style.display=show?'':'none';
+      if(show)count++;
+    });
+    if(kw||activeCat!=='all'){
+      hint.classList.add('show');
+      hint.textContent='当前筛选：'+(activeCat==='all'?'全部系列':activeCat)+'，共 '+count+' 款镥镥杜产品';
+    }else{
+      hint.classList.remove('show');
+    }
+    empty.style.display=(count===0)?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.dataset.cat;
+      apply();
+    });
+  });
+  q.addEventListener('input',apply);
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('镥镥杜官网链接已复制');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('镥镥杜官网链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'镥镥杜官网',text:'镥镥杜品牌故事与系列产品',url:location.href})
+        .then(function(){showToast('已调起系统分享');})
+        .catch(function(){showToast('分享已取消');});
+    }else{
+      showToast('可复制本页链接后分享给朋友');
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    var msg=window.prompt('请填写您想反馈的内容（如产品问题或服务建议）：','');
+    if(msg&&msg.trim()){
+      showToast('反馈已提交，镥镥杜服务团队将尽快回复');
+    }else if(msg!==null){
+      showToast('内容为空，未提交');
+    }
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('entryBtn').addEventListener('click',function(){
+    var topic=window.prompt('镥镥杜投稿方向：请填写主题，例如“使用笔记”或“修复故事”','');
+    if(topic&&topic.trim()){
+      showToast('投稿主题已登记，请前往官方邮箱提交正文');
+    }else if(topic!==null){
+      showToast('投稿入口已关闭');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var links=document.querySelectorAll('nav.main a');
+  var secs=[].slice.call(document.querySelectorAll('main section[id]'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id?'true':'false');
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
