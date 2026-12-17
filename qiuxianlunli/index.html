@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋霰纶理_秋霰纶理品牌解析_秋霰纶理产品与工艺</title>
+<meta name="description" content="秋霰纶理是专注东方秋意面料的纺织品牌，提供新品系列、工艺流程、面料参数与门店资讯，展现秋霰纶理的质感与设计理念。">
+<meta name="keywords" content="秋霰纶理,秋霰纶理面料,秋霰纶理工艺,秋霰纶理品牌">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#465568;
+  --brand:#8a3b3b;
+  --brand-2:#c07b46;
+  --brand-3:#2f5d62;
+  --surface:#f4f6f8;
+  --surface-2:#e7ecf1;
+  --line:#c9d3dd;
+  --white:#ffffff;
+  --shadow:0 12px 34px rgba(27,36,48,.12);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.78;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:.5rem;top:.5rem}
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,246,248,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.24rem;font-weight:800;letter-spacing:.06em;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo span{display:inline-block;width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--surface-2)}
+nav.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.42rem .7rem;border-radius:9px;color:var(--ink-soft);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--surface-2);color:var(--brand);text-decoration:none;outline:none}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(27,36,48,.86),rgba(47,93,98,.72)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,9vw,6.5rem) 0}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.2em;padding:.28rem .8rem;
+  border:1px solid rgba(255,255,255,.5);border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,5vw,3.3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.02em}
+.hero p{max-width:46rem;font-size:clamp(.98rem,1.6vw,1.12rem);color:#eef2f6;margin:0 0 1.8rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:10px;font-weight:700;
+  transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand-2);color:#20150c}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(192,123,70,.4);text-decoration:none;color:#20150c}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.9rem;margin-top:2.2rem;max-width:720px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.75rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:#ffd9b3}
+.stat span{font-size:.85rem;color:#dde5ec}
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:var(--white)}
+.section-head{max-width:56rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2.1rem);line-height:1.3;margin:0 0 .6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.tagline{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);font-weight:700;margin-bottom:.5rem}
+/* grid cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.meta{font-size:.8rem;color:var(--brand-3);font-weight:700;letter-spacing:.04em}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.act{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  border-radius:8px;padding:.32rem .62rem;font-size:.83rem;cursor:pointer;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{background:var(--surface-2);border-color:var(--brand-2);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.liked{background:#c0392b;border-color:#c0392b;color:#fff}
+/* filter */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+/* craft list */
+.craft{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.craft-item{background:var(--white);border-left:4px solid var(--brand-2);border-radius:10px;padding:1.05rem 1.2rem;box-shadow:0 6px 18px rgba(27,36,48,.06)}
+.craft-item h3{margin:0 0 .4rem;font-size:1.02rem}
+.craft-item p{margin:0;color:var(--ink-soft);font-size:.94rem}
+/* article / long text */
+.article-grid{display:grid;gap:2rem;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start}
+.prose h3{margin-top:1.6rem;font-size:1.12rem}
+.prose p{color:var(--ink-soft)}
+.prose blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;background:var(--surface-2);border-left:4px solid var(--brand-3);
+  border-radius:8px;color:var(--ink);font-style:normal;
+}
+.aside-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:sticky;top:96px}
+.aside-card h3{margin-top:0;font-size:1.02rem}
+.aside-card ul{padding-left:1.1rem;margin:.6rem 0 0;color:var(--ink-soft);font-size:.92rem}
+.aside-card li{margin-bottom:.4rem}
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--ink);background:var(--surface-2)}
+th,td{padding:.72rem 1rem;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--surface);color:var(--ink);font-weight:700}
+tbody tr:hover{background:var(--surface)}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem}
+details[open]{border-color:var(--brand-2);box-shadow:0 8px 20px rgba(27,36,48,.07)}
+summary{cursor:pointer;padding:.85rem 1rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:700}
+details[open] summary::after{content:"－"}
+details p{padding:0 1rem 1rem;margin:0;color:var(--ink-soft)}
+/* search */
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 220px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:var(--white);color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.search-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;min-height:1.3em}
+.empty-note{color:var(--ink-soft);font-size:.92rem;display:none}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--surface-2);display:grid;gap:1.3rem}
+.timeline li{position:relative;padding-left:1.4rem}
+.timeline li::before{content:"";position:absolute;left:-.58rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;background:var(--brand-2);border:2px solid var(--white)}
+.timeline b{display:block;color:var(--brand);font-size:.9rem;letter-spacing:.05em}
+.timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem}
+/* footer */
+footer.site-foot{background:var(--ink);color:#cfd8e2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site-foot a{color:#f0d3b6}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:1.6rem}
+footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+footer li{margin-bottom:.35rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.9rem;z-index:300;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#to-top.show{opacity:1;pointer-events:auto}
+#to-top:hover{transform:translateY(-3px)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(27,36,48,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:400;
+}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.5rem 1.6rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{border:1px solid var(--line);background:var(--surface);border-radius:9px;padding:.45rem .9rem;cursor:pointer;font-weight:600}
+/* responsive */
+@media (max-width:1024px){
+  .article-grid{grid-template-columns:1fr}
+  .aside-card{position:static}
+}
+@media (max-width:768px){
+  .head-bar{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  nav.main-nav{width:100%;display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0}
+  nav.main-nav a{padding:.6rem .7rem}
+  .hero-inner{padding:2.4rem 0 2.8rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"秋霰纶理",
+  "description":"秋霰纶理是专注东方秋意面料的纺织品牌，围绕秋霰纶理面料、秋霰纶理工艺与秋霰纶理新品系列展开设计与研发。",
+  "url":"https://www.qiuxianlunli.example/",
+  "logo":"https://www.qiuxianlunli.example/logo.png",
+  "foundingDate":"2009-09-18",
+  "address":{"@type":"PostalAddress","addressCountry":"CN"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"秋霰纶理",
+  "url":"https://www.qiuxianlunli.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qiuxianlunli.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="container head-bar">
+    <a class="logo" href="#top" aria-label="秋霰纶理 首页"><span aria-hidden="true"></span>秋霰纶理</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#series">新品系列</a></li>
+        <li><a href="#craft">工艺流程</a></li>
+        <li><a href="#insight">面料解析</a></li>
+        <li><a href="#spec">参数与选型</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <p class="eyebrow">秋意 · 轻霰 · 经纬有序</p>
+      <h1 id="heroTitle">秋霰纶理：把一场秋日的清冽，织进每一寸面料</h1>
+      <p>秋霰纶理是专注东方秋意质地的纺织品牌。我们以“秋霰”为灵感，取秋日清晨薄霜与微雨之间的清透手感，以“纶理”为工艺准则，梳理纤维之间的秩序与张力。从纱线选配、织造结构到后整理手感，秋霰纶理面料在挺括与柔软之间寻找恰当分寸，适用于大衣、风衣、衬衫与通勤套装等秋冬衣着，也服务于设计师品牌的小批量定制开发。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#series">查看秋霰纶理新品系列</a>
+        <a class="btn btn-ghost" href="#craft">了解秋霰纶理工艺流程</a>
+      </div>
+      <div class="hero-stats" aria-label="秋霰纶理核心数据">
+        <div class="stat"><b>17</b><span>年面料研发沉淀</span></div>
+        <div class="stat"><b>240+</b><span>款在产秋霰纶理面料</span></div>
+        <div class="stat"><b>98%</b><span>首样一次通过率</span></div>
+        <div class="stat"><b>12</b><span>道核心整理工序</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" class="section-alt" aria-labelledby="brandTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">BRAND PHILOSOPHY</span>
+        <h2 id="brandTitle">秋霰纶理的品牌理念：克制、清透、经得起日常</h2>
+        <p>我们不追逐短暂的视觉刺激，而是把重心放在穿着者一整天里的真实感受。秋霰纶理相信，好面料需要在光泽、弹性、透气与耐洗之间取得平衡，这种平衡来自对纤维与结构的反复验证。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理面料在自然光下的浅灰织纹细节"></figure>
+          <div class="card-body">
+            <span class="meta">质感主张</span>
+            <h3>清透不寡淡的秋霰光泽</h3>
+            <p>秋霰纶理面料采用低饱和度的漫反射整理，光泽含蓄柔和，避免强反光带来的廉价感。面料在室内灯光与户外自然光下呈现细微差异，让衣着在通勤和社交场景之间自然过渡。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理工坊内纱线筒与织造设备摆放整齐"></figure>
+          <div class="card-body">
+            <span class="meta">工艺准则</span>
+            <h3>纶理有序的结构设计</h3>
+            <p>从经密与纬密的配比，到纱线捻度的微调，秋霰纶理用可复现的参数体系管理每一款面料的骨架。稳定的结构让成衣在裁剪、缝制与整烫后仍保持轮廓，不轻易走形。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=800&q=70" alt="穿着秋霰纶理风衣面料的模特在秋日街头行走"></figure>
+          <div class="card-body">
+            <span class="meta">穿着体验</span>
+            <h3>可被日常反复验证的耐用度</h3>
+            <p>秋霰纶理在实验室之外引入真实穿着测试：连续洗护、摩擦起球、袖口弯折、背包肩带压迫等项目，确保面料在三个月以上的日常使用后依旧保持平整与色泽稳定。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">SEASONAL COLLECTION</span>
+        <h2 id="seriesTitle">秋霰纶理新品系列：按场景挑选你的秋日面料</h2>
+        <p>以下系列均可通过下方筛选与搜索快速定位。点击“收藏”可标记感兴趣的面料，点击“点赞”记录你偏好的手感情调。</p>
+      </div>
+
+      <div class="search-row">
+        <label class="visually-hidden" for="seriesSearch" style="position:absolute;left:-999px">搜索秋霰纶理面料系列</label>
+        <input id="seriesSearch" type="search" placeholder="搜索：风衣 / 衬衫 / 针织 / 挺括 / 轻薄" autocomplete="off">
+        <button class="btn btn-primary" type="button" id="searchClear">清空</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="filters" id="filters" role="group" aria-label="按品类筛选秋霰纶理系列">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部系列</button>
+        <button class="chip" type="button" data-filter="coat" aria-pressed="false">大衣与风衣</button>
+        <button class="chip" type="button" data-filter="shirt" aria-pressed="false">衬衫与衬衫布</button>
+        <button class="chip" type="button" data-filter="knit" aria-pressed="false">针织与羊毛混纺</button>
+        <button class="chip" type="button" data-filter="suit" aria-pressed="false">通勤套装面料</button>
+      </div>
+
+      <div class="grid" id="seriesGrid">
+        <article class="card" data-cat="coat" data-keywords="风衣 挺括 防泼水 秋雨 大衣">
+          <figure><img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理防泼水挺括风衣面料制成的长款外套"></figure>
+          <div class="card-body">
+            <span class="meta">大衣与风衣</span>
+            <h3>霰影系列 · 防泼水挺括风衣料</h3>
+            <p>秋霰纶理霰影系列在棉与再生涤的混纺基础上加入防泼水整理，应对秋日小阵雨。手感干净，垂落有重量感，适合廓形风衣与轻薄派克服。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="128">点赞 <span>128</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="coat" data-keywords="羊毛 大衣 双面 保暖 秋冬">
+          <figure><img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理双面羊毛大衣面料挂在衣架上展示"></figure>
+          <div class="card-body">
+            <span class="meta">大衣与风衣</span>
+            <h3>霜序系列 · 双面羊毛大衣料</h3>
+            <p>以美利奴羊毛为主体的双面结构，秋霰纶理通过双面同色整理减少里衬依赖，降低成衣重量，同时保留挺括的肩线与柔软触感。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="96">点赞 <span>96</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shirt" data-keywords="衬衫 轻薄 抗皱 通勤 免烫">
+          <figure><img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理轻薄抗皱衬衫面料制成的白色衬衫"></figure>
+          <div class="card-body">
+            <span class="meta">衬衫与衬衫布</span>
+            <h3>清霰系列 · 轻薄抗皱衬衫布</h3>
+            <p>秋霰纶理清霰系列注重透气与挺括的平衡，纱线细度均匀，布面洁净，适合需要长时间伏案的办公与差旅场景。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="154">点赞 <span>154</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="shirt" data-keywords="天丝 衬衫 垂坠 亲肤 柔滑">
+          <figure><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理天丝混纺衬衫面料在桌面上的垂坠效果"></figure>
+          <div class="card-body">
+            <span class="meta">衬衫与衬衫布</span>
+            <h3>秋纶系列 · 天丝混纺垂坠衬衫布</h3>
+            <p>天丝与棉的混纺让布面更有流动感，秋霰纶理以低张力织造保留纤维的柔滑，适合做宽松衬衫与连衣裙式上衣。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="87">点赞 <span>87</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="knit" data-keywords="针织 羊毛 混纺 柔软 打底">
+          <figure><img src="https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理羊毛混纺针织面料叠放展示"></figure>
+          <div class="card-body">
+            <span class="meta">针织与羊毛混纺</span>
+            <h3>暖霰系列 · 羊毛混纺针织布</h3>
+            <p>秋霰纶理暖霰系列以细支羊毛与腈纶混纺，兼顾保暖与抗起球表现，适合秋冬打底衫、开衫与针织外套。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="112">点赞 <span>112</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="knit" data-keywords="罗纹 弹力 针织 领口 袖口">
+          <figure><img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理弹力罗纹针织面料细节特写"></figure>
+          <div class="card-body">
+            <span class="meta">针织与羊毛混纺</span>
+            <h3>纶纹系列 · 弹力罗纹针织料</h3>
+            <p>用于领口、袖口与下摆的配套罗纹，秋霰纶理控制回弹率与色差，让成衣配件与主体面料保持一致的色泽与手感。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="64">点赞 <span>64</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suit" data-keywords="通勤 套装 抗皱 弹力 西装">
+          <figure><img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理通勤套装面料制成的西装外套"></figure>
+          <div class="card-body">
+            <span class="meta">通勤套装面料</span>
+            <h3>理格系列 · 弹力抗皱通勤面料</h3>
+            <p>秋霰纶理理格系列在精纺结构中加入少量弹力纤维，久坐后不易起皱，适合西装外套、直筒西裤与成套着装。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="141">点赞 <span>141</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="suit" data-keywords="斜纹 卡其 休闲 通勤 耐磨">
+          <figure><img src="https://images.unsplash.com/photo-1626497764746-6dc36546b388?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理斜纹休闲通勤面料布卷展示"></figure>
+          <div class="card-body">
+            <span class="meta">通勤套装面料</span>
+            <h3>霰纹系列 · 斜纹耐磨休闲通勤料</h3>
+            <p>斜纹组织带来清晰的表面肌理，秋霰纶理通过预缩与固色处理提升尺寸稳定性，适合休闲西裤、工装外套与半裙。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="73">点赞 <span>73</span></button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的秋霰纶理系列，试试其他关键词，例如“羊毛”“衬衫”“弹力”。</p>
+    </div>
+  </section>
+
+  <section id="craft" class="section-alt" aria-labelledby="craftTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">CRAFT PROCESS</span>
+        <h2 id="craftTitle">秋霰纶理工艺流程：从纱线到成布的十二道关键控制</h2>
+        <p>秋霰纶理把流程拆解为可检测的节点，每个节点都有明确的参数区间与检验方式，让不同批次的交付保持稳定。</p>
+      </div>
+      <div class="craft">
+        <div class="craft-item">
+          <h3>01 纤维选择与配比</h3>
+          <p>根据用途确定羊毛、棉、天丝、再生涤等纤维的配比，秋霰纶理优先选择可追溯批次，并对长度、细度与含杂率进行抽检，为后续纺纱稳定性打底。</p>
+        </div>
+        <div class="craft-item">
+          <h3>02 纱线捻度与条干控制</h3>
+          <p>捻度直接影响面料的挺括与光泽。秋霰纶理在同一系列内保持捻度区间一致，避免不同缸次之间出现手感漂移，同时记录条干不匀率作为质量档案。</p>
+        </div>
+        <div class="craft-item">
+          <h3>03 织造结构与密度设定</h3>
+          <p>平纹、斜纹、缎纹与双层结构各有适用场景。秋霰纶理按成衣部位反推织造密度，既要留出缝制弹性，也要保证布面在整烫后不塌陷。</p>
+        </div>
+        <div class="craft-item">
+          <h3>04 退浆与精练</h3>
+          <p>去除织造过程中的浆料与杂质，让纤维自然舒展。秋霰纶理控制精练温度与时间，避免过度处理导致纤维损伤或手感发涩。</p>
+        </div>
+        <div class="craft-item">
+          <h3>05 染色与色牢度验证</h3>
+          <p>秋霰纶理采用低浴比染色工艺，并在染后完成耐洗、耐摩擦与耐光色牢度测试，确保成衣在洗涤与日晒之后仍保持稳定的色阶。</p>
+        </div>
+        <div class="craft-item">
+          <h3>06 定型与手感整理</h3>
+          <p>通过定型温度、车速与张力三者的协同，调整布面的平整度与柔软度。秋霰纶理为不同系列建立独立的手感档案，作为后续批次复现的依据。</p>
+        </div>
+        <div class="craft-item">
+          <h3>07 防泼水与功能整理</h3>
+          <p>针对风衣与外套面料，秋霰纶理加入防泼水或抗皱整理，并通过多次洗护后的性能复测，确认功能整理不会随使用迅速衰减。</p>
+        </div>
+        <div class="craft-item">
+          <h3>08 预缩与尺寸稳定</h3>
+          <p>预缩处理减少成衣在后续洗涤中的缩水风险。秋霰纶理以经纬向缩率双重记录的方式，为裁剪工序提供更可靠的排料依据。</p>
+        </div>
+        <div class="craft-item">
+          <h3>09 验布与瑕疵分级</h3>
+          <p>在标准光源下逐米验布，按瑕疵类型与长度分级标记。秋霰纶理提供验布报告，帮助设计师与工厂快速判断可裁区域。</p>
+        </div>
+        <div class="craft-item">
+          <h3>10 打卷与仓储</h3>
+          <p>布卷张力与存放环境同样影响最终呈现。秋霰纶理采用恒湿仓储并控制堆码高度，避免边口压痕与局部变形。</p>
+        </div>
+        <div class="craft-item">
+          <h3>11 小批量打样支持</h3>
+          <p>为独立设计师品牌提供小批量打样，秋霰纶理支持色卡比对、手感样寄送与快速复样，缩短从构想到成衣的开发周期。</p>
+        </div>
+        <div class="craft-item">
+          <h3>12 交付与追溯</h3>
+          <p>每批面料附带批次编号与关键工艺参数摘要，秋霰纶理可按批次追溯到纱线来源与整理记录，便于后续补单时保持一致。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FABRIC INSIGHT</span>
+        <h2 id="insightTitle">秋霰纶理面料解析：读懂手感背后的结构逻辑</h2>
+        <p>面料的好坏不只在第一眼的观感，更在穿着若干小时后的体感。以下内容从结构、整理与搭配三个角度，解析秋霰纶理面料的特点。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <h3>为什么秋霰纶理强调“挺括”与“透气”的并存</h3>
+          <p>秋冬衣物常面临一个矛盾：为了保暖与廓形，面料往往做得更厚更密，但穿着者长时间处于室内环境时容易感到闷热。秋霰纶理在开发大衣与风衣面料时，优先考虑纱线的截面结构与织物的孔隙率，让布面在保持外观挺括的同时保留空气流动的空间。这种思路带来的直接结果是，成衣在室外能挡风，在室内不至于立刻闷汗。</p>
+          <h3>漫反射光泽如何影响高级感</h3>
+          <p>强反光会让面料看起来单薄，过度哑光又容易显得沉闷。秋霰纶理在整理阶段控制纤维表面的平整程度，让光线以柔和的方式散开。这种漫反射光泽在不同光源下呈现细微差异，正是它被认为“耐看”的原因。对设计师而言，这类面料的优势在于拍摄与实穿之间差异更小，成衣上架后不容易出现买家秀与宣传图的明显落差。</p>
+          <blockquote>秋霰纶理的判断标准很朴素：一件外套在连续穿着三十天之后，是否还愿意被挂在玄关最顺手的位置。这个问题的答案，取决于面料在摩擦、弯折与洗护之后的表现。</blockquote>
+          <h3>抗皱与弹性的取舍</h3>
+          <p>增加弹力纤维可以提升活动自由度，但过量会让面料失去骨感。秋霰纶理在通勤套装面料中以较低比例引入弹力成分，配合预缩与定型控制，让面料在久坐后能够回弹，同时保持西裤的直线轮廓。对穿着者来说，这种平衡意味着上班路上不会因为蹲下整理鞋带而留下明显折痕。</p>
+          <h3>后整理与耐洗表现的关系</h3>
+          <p>功能整理并非一次性的“涂层效果”。秋霰纶理在防泼水、抗皱等整理完成后进行多次洗护复测，观察性能衰减曲线，并据此调整整理配方。对品牌客户来说，这意味着成衣在上市后的数月内不必担心面料性能快速下降，售后投诉风险更低。</p>
+          <h3>搭配建议：从面料出发的造型思路</h3>
+          <p>秋霰纶理的大衣与风衣面料适合与高领针织、直筒裤形成简洁的纵向线条；衬衫布适合搭配同色系半裙或马甲，强调层次；通勤面料则以低饱和配色呈现利落的套装感。由于秋霰纶理面料本身具备一定的肌理，搭配时可以减少装饰性配件的数量，让面料成为视觉重点。</p>
+        </div>
+        <aside class="aside-card" aria-label="秋霰纶理快速要点">
+          <h3>快速要点</h3>
+          <ul>
+            <li>秋霰纶理面料覆盖大衣、风衣、衬衫、针织与通勤套装五大方向。</li>
+            <li>核心优势是漫反射光泽与稳定结构，适合追求耐看的设计师品牌。</li>
+            <li>小批量打样与批次追溯，是秋霰纶理服务定制客户的重点。</li>
+            <li>每批面料附带验布报告与工艺参数摘要。</li>
+            <li>支持色卡比对与手感样寄送，缩短选样周期。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="spec" class="section-alt" aria-labelledby="specTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">SPECIFICATION</span>
+        <h2 id="specTitle">秋霰纶理参数与选型：常见面料对照表</h2>
+        <p>下表列出秋霰纶理主力系列的典型参数，用于初步选型参考。实际交付参数以批次检验报告为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>秋霰纶理主力系列参数对照</caption>
+          <thead>
+            <tr><th scope="col">系列</th><th scope="col">主要成分</th><th scope="col">克重参考</th><th scope="col">推荐用途</th><th scope="col">关键特性</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>霰影系列</td><td>棉 / 再生涤</td><td>约 280 g/m²</td><td>风衣、轻薄派克服</td><td>防泼水、挺括、垂坠</td></tr>
+            <tr><td>霜序系列</td><td>美利奴羊毛</td><td>约 460 g/m²</td><td>双面大衣</td><td>保暖、双面同色整理</td></tr>
+            <tr><td>清霰系列</td><td>棉 / 涤</td><td>约 130 g/m²</td><td>通勤衬衫</td><td>轻薄、抗皱、透气</td></tr>
+            <tr><td>秋纶系列</td><td>天丝 / 棉</td><td>约 145 g/m²</td><td>宽松衬衫、上衣</td><td>柔滑、垂坠、亲肤</td></tr>
+            <tr><td>暖霰系列</td><td>羊毛 / 腈纶</td><td>约 320 g/m²</td><td>打底衫、开衫</td><td>保暖、抗起球</td></tr>
+            <tr><td>纶纹系列</td><td>棉 / 弹力纤维</td><td>约 260 g/m²</td><td>领口、袖口配件</td><td>高回弹、色差控制</td></tr>
+            <tr><td>理格系列</td><td>精纺羊毛混纺</td><td>约 270 g/m²</td><td>西装、西裤</td><td>弹力、抗皱、直线轮廓</td></tr>
+            <tr><td>霰纹系列</td><td>棉 / 涤斜纹</td><td>约 300 g/m²</td><td>休闲西裤、工装外套</td><td>耐磨、预缩、固色</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-soft)">选型建议：如果客户主打通勤场景，可优先考虑清霰与理格系列；如果偏向户外与风雨天气，霰影系列的防泼水表现更合适；若追求柔软亲肤的秋冬内搭，暖霰系列的羊毛混纺手感更贴合需求。秋霰纶理可提供组合方案，帮助同一季产品线在色彩与手感上保持一致。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">INDUSTRY NEWS</span>
+        <h2 id="newsTitle">秋霰纶理与行业动态</h2>
+        <p>围绕秋霰纶理的面料研发、供应链协作与可持续实践，整理近期值得关注的信息。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理研发团队讨论面料色卡与手感样"></figure>
+          <div class="card-body">
+            <span class="meta">2026 年 10 月</span>
+            <h3>秋霰纶理发布新一季低饱和色卡</h3>
+            <p>新色卡覆盖雾蓝、苔绿、砖红与灰杏等十二个色号，均以低饱和处理，适配秋冬通勤与休闲场景。秋霰纶理同步开放小批量色样申请。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理面料展示厅内的布料陈列墙"></figure>
+          <div class="card-body">
+            <span class="meta">2026 年 9 月</span>
+            <h3>秋霰纶理拓展小批量打样服务</h3>
+            <p>针对独立设计师品牌起订量有限的实际情况，秋霰纶理优化了打样排期与色卡比对流程，将常见系列的复样周期进一步压缩。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=70" alt="秋霰纶理可持续纤维原料检验场景"></figure>
+          <div class="card-body">
+            <span class="meta">2026 年 8 月</span>
+            <h3>秋霰纶理加强可追溯纤维采购</h3>
+            <p>秋霰纶理在再生涤与有机棉采购环节建立更细的批次记录，便于客户在成衣标签与宣传材料中准确说明原料来源。</p>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.2rem">秋霰纶理发展里程</h3>
+      <ol class="timeline">
+        <li><b>2009</b><p>秋霰纶理品牌成立，聚焦秋冬季风衣与大衣面料的基础织造。</p></li>
+        <li><b>2014</b><p>建立手感档案体系，开始以参数化方式管理不同系列的整理工艺。</p></li>
+        <li><b>2019</b><p>推出双面羊毛大衣料，逐步形成秋霰纶理的秋冬主力产品线。</p></li>
+        <li><b>2023</b><p>扩容小批量打样能力，服务更多独立设计师与小型成衣品牌。</p></li>
+        <li><b>2026</b><p>发布十二色低饱和色卡，并完善批次追溯与验布报告交付流程。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="section-alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">秋霰纶理常见问题</h2>
+        <p>关于秋霰纶理面料选型、打样、交付与洗护的集中解答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>秋霰纶理面料的最小起订量是多少？</summary>
+          <p>秋霰纶理对常见系列支持小批量打样。常规大货以整卷起订，具体数量按系列与颜色确认；打样阶段可先寄送手感样与色卡，再根据成衣开发进度安排复样。</p>
+        </details>
+        <details>
+          <summary>如何判断一款秋霰纶理面料适合风衣还是衬衫？</summary>
+          <p>可从克重、结构与整理方式判断。风衣类更适合克重较高、具备防泼水整理的霰影系列；衬衫类适合轻薄、抗皱的清霰与秋纶系列。秋霰纶理可提供选型建议，结合成衣版型与季节场景一起判断。</p>
+        </details>
+        <details>
+          <summary>秋霰纶理面料洗护时需要注意什么？</summary>
+          <p>含羊毛系列建议低温中性洗涤并平铺晾干，避免高温烘干；防泼水系列洗涤后可在低温下轻微恢复整理；衬衫类可机洗但建议反面洗涤。秋霰纶理会随货附上对应系列的洗护说明。</p>
+        </details>
+        <details>
+          <summary>秋霰纶理如何保证不同批次之间的色差与手感一致？</summary>
+          <p>秋霰纶理以批次编号记录纱线来源、染色参数与整理工艺，并在交付前完成色卡比对与手感复核。对于长期返单的系列，可沿用手感档案与染色配方，减少批次之间的波动。</p>
+        </details>
+        <details>
+          <summary>秋霰纶理是否提供面料检测报告？</summary>
+          <p>提供。秋霰纶理可按批次出具验布报告与关键理化指标记录，包括克重、缩率、色牢度与功能整理后的复测结果，便于成衣品牌进行质量控制与对外说明。</p>
+        </details>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="openAuthor" style="color:var(--brand);border-color:var(--brand);background:#fff">查看品牌小编信息</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>秋霰纶理</h4>
+        <p style="font-size:.92rem;margin:0">秋霰纶理专注东方秋意面料，围绕秋霰纶理面料、秋霰纶理工艺与秋霰纶理新品系列，为成衣品牌与设计师提供稳定可选的材料方案。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#series">新品系列</a></li>
+          <li><a href="#craft">工艺流程</a></li>
+          <li><a href="#spec">参数与选型</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#insight">面料解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系秋霰纶理</h4>
+        <ul>
+          <li>选样与打样咨询：工作日 9:00–18:00</li>
+          <li>邮箱：hello@qiuxianlunli.example</li>
+          <li>地址：中国 · 长三角纺织产业带</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 秋霰纶理 版权所有</span>
+      <span>秋霰纶理 · 秋意面料与工艺研究</span>
+    </div>
+  </div>
+</footer>
+
+<button id="to-top" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <h3 id="authorTitle">秋霰纶理品牌小编</h3>
+    <p>负责整理秋霰纶理的面料系列资料、工艺说明与选型建议。日常与织造、整理和打样团队协作，记录每一批面料的参数与手感变化，帮助客户更快找到合适的秋霰纶理面料。</p>
+    <p>如需选样、打样或批次资料，可通过页脚邮箱联系，说明成衣品类与预计用量，我们会安排对应的面料顾问对接。</p>
+    <button class="modal-close" type="button" id="closeModal">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* active nav on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current', current && a.getAttribute('href') === '#' + current.id ? 'true' : 'false');
+    });
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('to-top');
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    setActive();
+  }, {passive:true});
+  setActive();
+
+  /* like + favorite */
+  document.getElementById('seriesGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count--;
+      } else {
+        btn.classList.add('liked');
+        count++;
+      }
+      btn.dataset.count = count;
+      span.textContent = count;
+      showToast(btn.classList.contains('liked') ? '已点赞这一款秋霰纶理面料' : '已取消点赞');
+    }
+    if(btn.classList.contains('fav')){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏，稍后在选样时提醒自己');
+    }
+  });
+
+  /* filters + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  var search = document.getElementById('seriesSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+    searchHint.textContent = (q || currentFilter !== 'all')
+      ? '当前显示 ' + visible + ' 款秋霰纶理系列' + (q ? '，关键词“' + search.value.trim() + '”' : '')
+      : '共 ' + visible + ' 款秋霰纶理系列，可点击收藏或点赞。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+  document.getElementById('searchClear').addEventListener('click', function(){
+    search.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    search.focus();
+  });
+  applyFilter();
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给同事'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* modal */
+  var modal = document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    modal.classList.add('open');
+    document.getElementById('closeModal').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+})();
+</script>
+</body>
+</html>
